@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>FormatVersion</key>
+	<integer>1</integer>
+	<key>Store</key>
+	<dict>
+		<key>DMsOnlyTests</key>
+		<dict>
+			<key>URLRulesTests</key>
+			<dict>
+				<key>testAllowedPaths</key>
+				<dict>
+					<key>mrnet</key>
+					<real>0.0077660083770751953</real>
+				</dict>
+				<key>testBlockedPaths</key>
+				<dict>
+					<key>mrnet</key>
+					<real>0.0027390718460083008</real>
+				</dict>
+				<key>testInboxURL</key>
+				<dict>
+					<key>mrnet</key>
+					<real>0.0025659799575805664</real>
+				</dict>
+				<key>testInstagramHost</key>
+				<dict>
+					<key>mrnet</key>
+					<real>0.0025610923767089844</real>
+				</dict>
+				<key>testLoginHelperHost</key>
+				<dict>
+					<key>mrnet</key>
+					<real>0.0026260614395141602</real>
+				</dict>
+			</dict>
+		</dict>
+	</dict>
+</dict>
+</plist>

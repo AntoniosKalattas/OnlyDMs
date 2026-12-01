@@ -1,0 +1,18 @@
+{
+  "" : {
+    "diagnostics" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnly.build/Objects-normal/x86_64/DMsOnly-master.dia",
+    "emit-module-dependencies" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnly.build/Objects-normal/x86_64/DMsOnly-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnly.build/Objects-normal/x86_64/DMsOnly-master-emit-module.dia",
+    "swift-dependencies" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnly.build/Objects-normal/x86_64/DMsOnly-master.swiftdeps"
+  },
+  "/Users/admin/Downloads/instagramApp/DMsOnlyApp.swift" : {
+    "const-values" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnly.build/Objects-normal/x86_64/DMsOnlyApp.swiftconstvalues",
+    "dependencies" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnly.build/Objects-normal/x86_64/DMsOnlyApp.d",
+    "diagnostics" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnly.build/Objects-normal/x86_64/DMsOnlyApp.dia",
+    "index-unit-output-path" : "/DMsOnly.build/Debug-iphonesimulator/DMsOnly.build/Objects-normal/x86_64/DMsOnlyApp.o",
+    "llvm-bc" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnly.build/Objects-normal/x86_64/DMsOnlyApp.bc",
+    "object" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnly.build/Objects-normal/x86_64/DMsOnlyApp.o",
+    "swift-dependencies" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnly.build/Objects-normal/x86_64/DMsOnlyApp.swiftdeps",
+    "swiftmodule" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnly.build/Objects-normal/x86_64/DMsOnlyApp~partial.swiftmodule"
+  }
+}

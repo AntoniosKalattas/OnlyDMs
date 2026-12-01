@@ -1,0 +1,18 @@
+{
+  "" : {
+    "diagnostics" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnlyTests.build/Objects-normal/x86_64/DMsOnlyTests-master.dia",
+    "emit-module-dependencies" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnlyTests.build/Objects-normal/x86_64/DMsOnlyTests-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnlyTests.build/Objects-normal/x86_64/DMsOnlyTests-master-emit-module.dia",
+    "swift-dependencies" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnlyTests.build/Objects-normal/x86_64/DMsOnlyTests-master.swiftdeps"
+  },
+  "/Users/admin/Downloads/instagramApp/Tests/URLRulesTests.swift" : {
+    "const-values" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnlyTests.build/Objects-normal/x86_64/URLRulesTests.swiftconstvalues",
+    "dependencies" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnlyTests.build/Objects-normal/x86_64/URLRulesTests.d",
+    "diagnostics" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnlyTests.build/Objects-normal/x86_64/URLRulesTests.dia",
+    "index-unit-output-path" : "/DMsOnly.build/Debug-iphonesimulator/DMsOnlyTests.build/Objects-normal/x86_64/URLRulesTests.o",
+    "llvm-bc" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnlyTests.build/Objects-normal/x86_64/URLRulesTests.bc",
+    "object" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnlyTests.build/Objects-normal/x86_64/URLRulesTests.o",
+    "swift-dependencies" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnlyTests.build/Objects-normal/x86_64/URLRulesTests.swiftdeps",
+    "swiftmodule" : "/Users/admin/Downloads/instagramApp/build/Build/Intermediates.noindex/DMsOnly.build/Debug-iphonesimulator/DMsOnlyTests.build/Objects-normal/x86_64/URLRulesTests~partial.swiftmodule"
+  }
+}

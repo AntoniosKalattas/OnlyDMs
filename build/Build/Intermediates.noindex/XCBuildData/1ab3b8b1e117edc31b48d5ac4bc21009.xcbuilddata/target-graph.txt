@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'DMsOnlyTests' in project 'DMsOnly'
+➜ Explicit dependency on target 'DMsOnly' in project 'DMsOnly'
+Target 'DMsOnly' in project 'DMsOnly' (no dependencies)
